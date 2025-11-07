@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: white;
+    }
+
+    .display {
+      background-color: #e7eaff;
+      border: 5px solid #333;
+      border-radius: 20px;
+      padding: 20px 40px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    #time {
+      font-size: 6rem;
+      font-weight: bold;
+      color: #000;
+    }
+
+    #milliseconds {
+      display: block;
+      text-align: right;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #000;
+      margin-top: -10px;
+      margin-right: 10px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+      margin-top: 40px;
+    }
+
+    button {
+      width: 180px;
+      height: 80px;
+      font-size: 2rem;
+      font-weight: bold;
+      border: none;
+      border-radius: 15px;
+      color: black;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    #startBtn {
+      background-color: limegreen;
+    }
+
+    #startBtn.blue {
+      background-color: dodgerblue;
+      color: white;
+    }
+
+    #clearBtn {
+      background-color: red;
+      color: white;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="display">
+    <div id="time">00:00:00</div>
+    <div id="milliseconds">000</div>
+  </div>
+
+  <div class="buttons">
+    <button id="startBtn">Start</button>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
